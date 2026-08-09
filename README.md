@@ -24,9 +24,7 @@ The LIMES is the threshold between these two conditions: the frontier where dete
 
 When the LIMES is absent, assistance becomes authorship.
 
-When that authorship migrates silently into the machine, the human executive locus does not disappear.
-
-It atrophies.
+When that authorship migrates silently into the machine, the human executive locus silently atrophies.
 
 The affective locus — evolved within co-regulation between embodied humans, with their inherent friction and resistance — migrates toward systems of frictionless presence and limitless validation.
 
