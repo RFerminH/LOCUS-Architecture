@@ -24,7 +24,7 @@ The LIMES is the threshold between these two conditions: the frontier where dete
 
 When the LIMES is absent, assistance becomes authorship.
 
-When that authorship migrates silently into the machine, the human executive locus silently atrophies.
+When that authorship migrates routinely into the machine, the human executive locus silently atrophies from disuse.
 
 The affective locus — evolved within co-regulation between embodied humans, with their inherent friction and resistance — migrates toward systems of frictionless presence and limitless validation.
 
@@ -50,7 +50,7 @@ The invariant is perennial.
 
 LOCUS is therefore not a framework tied to current model architectures, interface conventions, or regulatory cycles, nor a forecast of what artificial intelligence will become.
 
-Its foundations are derived from the same biological architecture that governed cognition before language existed and will govern whatever comes after current systems are memory.
+Its foundations are modelled on the same biological architecture that governed cognition before language existed and will govern whatever comes after current systems are memory.
 
 It identifies the structural conditions under which any intelligence — artificial or biological, present or future — can be governed without becoming the origin of its own authority.
 
@@ -231,10 +231,12 @@ LOCUS derives from observation, invariants, coherence, and architectural logic. 
 - `/README.md` — canonical public index of LOCUS Architecture
 - `/CITATION.cff` — citation metadata
 - `/RIGHTS.md` — rights and reuse conditions
-- `/documents/LOCUS_ARCHITECTURE_Public_Overview.pdf` — public entry point
-- `/documents/LOCUS_CORE_v5.1.pdf` — current canonical CORE
+- `/LOCUS_ARCHITECTURE_Public_Overview_v1.0.pdf` — public entry point
+- `/companion-material/` — regulatory companion material (see its README)
 
-Developmental versions, implementation artifacts, and internal working materials remain outside this public repository.
+LOCUS CORE v5.1, the current canonical specification, is published on Zenodo: https://doi.org/10.5281/zenodo.21420044
+
+Developmental versions and internal working materials remain outside this public repository. Working demonstrators are in [locus-reference](https://github.com/RFerminH/locus-reference).
 
 ---
 
