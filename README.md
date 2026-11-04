@@ -66,10 +66,10 @@ LOCUS makes it governable.
 
 A concise entry point to the biological premise, constitutional axis, principal mechanisms, and current structure of the LOCUS Corpus.
 
-**Version:** 1.0  
-**DOI:** https://doi.org/10.5281/zenodo.21518833
+**Revised:** November 2026  
+**DOI:** https://doi.org/10.5281/zenodo.21518832
 
-[Open the Public Overview](https://doi.org/10.5281/zenodo.21518833)
+[Open the Public Overview](https://doi.org/10.5281/zenodo.21518832)
 
 ### LOCUS CORE v5.1
 
