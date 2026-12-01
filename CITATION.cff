@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the LOCUS Architecture Public Overview and consult the canonical LOCUS CORE."
 title: "LOCUS Architecture"
 authors:
-  - family-names: "Fermin Hernandez"
+  - family-names: "Fermín Hernández de Madrid"
     given-names: "Rafael"
     orcid: "https://orcid.org/0009-0007-1831-8294"
 version: "1.0"
@@ -18,7 +18,7 @@ preferred-citation:
   type: report
   title: "LOCUS Architecture: Public Overview of Governed Exocortical Delegation"
   authors:
-    - family-names: "Fermin Hernandez"
+    - family-names: "Fermín Hernández de Madrid"
       given-names: "Rafael"
       orcid: "https://orcid.org/0009-0007-1831-8294"
   year: 2026
@@ -31,12 +31,12 @@ references:
   - type: report
     title: "LOCUS CORE: Human Executive Locus Architecture for Governed Exocortical Systems"
     authors:
-      - family-names: "Fermin Hernandez"
+      - family-names: "Fermín Hernández de Madrid"
         given-names: "Rafael"
         orcid: "https://orcid.org/0009-0007-1831-8294"
     year: 2026
-    version: "5.1"
-    doi: "10.5281/zenodo.21420044"
-    url: "https://doi.org/10.5281/zenodo.21420044"
+    version: "Revised December 2026"
+    doi: "10.5281/zenodo.24716221"
+    url: "https://doi.org/10.5281/zenodo.24716221"
     publisher:
       name: "Zenodo"

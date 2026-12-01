@@ -1,6 +1,6 @@
 # Rights and Reuse Conditions
 
-© 2026 Rafael Fermin Hernandez. All rights reserved.
+© 2026 Rafael Fermín Hernández de Madrid. All rights reserved.
 
 The materials in this repository are publicly accessible for inspection, evaluation, and citation. Public availability does not constitute a grant of license.
 
@@ -10,15 +10,15 @@ Uses permitted by applicable law, including quotation with appropriate attributi
 
 ## Author
 
-Rafael Fermin Hernandez  
+Rafael Fermín Hernández de Madrid  
 ORCID: 0009-0007-1831-8294
 
 ## Canonical References
 
 ### LOCUS Architecture — Public Overview
 
-Fermin Hernandez, R. (2026). *LOCUS Architecture: Public Overview of Governed Exocortical Delegation* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.21518833
+Fermín Hernández de Madrid, R. (2026). *LOCUS Architecture: Public Overview of Governed Exocortical Delegation* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.21518833
 
 ### LOCUS CORE
 
-Fermin Hernandez, R. (2026). *LOCUS CORE: Human Executive Locus Architecture for Governed Exocortical Systems* (Version 5.1). Zenodo. https://doi.org/10.5281/zenodo.21420044
+Fermín Hernández de Madrid, R. (2026). *LOCUS CORE: Human Executive Locus Architecture for Governed Exocortical Systems* (Version 5.1). Zenodo. https://doi.org/10.5281/zenodo.21420044
