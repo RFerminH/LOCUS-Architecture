@@ -5,11 +5,11 @@ authors:
   - family-names: "Fermín Hernández de Madrid"
     given-names: "Rafael"
     orcid: "https://orcid.org/0009-0007-1831-8294"
-version: "1.0"
-date-released: "2026-07-23"
-doi: "10.5281/zenodo.21518833"
+version: "1.1"
+date-released: "2026-12-01"
+doi: "10.5281/zenodo.24722603"
 repository-code: "https://github.com/RFerminH/LOCUS-Architecture"
-url: "https://doi.org/10.5281/zenodo.21518833"
+url: "https://doi.org/10.5281/zenodo.24722603"
 abstract: >-
   LOCUS Architecture specifies the structural conditions under which
   exocortical systems may execute delegated cognitive work without becoming
@@ -22,9 +22,9 @@ preferred-citation:
       given-names: "Rafael"
       orcid: "https://orcid.org/0009-0007-1831-8294"
   year: 2026
-  version: "1.0"
-  doi: "10.5281/zenodo.21518833"
-  url: "https://doi.org/10.5281/zenodo.21518833"
+  version: "1.1"
+  doi: "10.5281/zenodo.24722603"
+  url: "https://doi.org/10.5281/zenodo.24722603"
   publisher:
     name: "Zenodo"
 references:
